@@ -1,0 +1,12 @@
+e.target.value
+e : event object that occured : onChange
+target : the HTML which is being changed
+value : hold the current value 
+
+
+
+Enter Your Name : [Vignan]
+
+Name is : Vignan
+
+

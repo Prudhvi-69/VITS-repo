@@ -1,0 +1,17 @@
+package com.tomato.potato;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.boot.persistence.autoconfigure.EntityScan;
+import org.springframework.data.jpa.repository.config.EnableJpaRepositories;
+
+@SpringBootApplication(scanBasePackages = "com.tomato")
+@EntityScan("com.tomato.entity")
+@EnableJpaRepositories("com.tomato.repository")
+public class PotatoApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(PotatoApplication.class, args);
+	}
+
+}

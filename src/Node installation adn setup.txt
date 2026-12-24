@@ -1,0 +1,18 @@
+Node installation adn setup 
+after installlation: node -v 
+Download Node : Download NodeJS  
+
+React 
+
+npx create-react-app secretWars 
+
+npm create vite@latest secretWars
+
+
+
+
+
+
+
+
+
